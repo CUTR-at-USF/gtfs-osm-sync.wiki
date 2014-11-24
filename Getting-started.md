@@ -1,4 +1,4 @@
-We haven't transitioned all our documentation from the old Google Code site yet.
+We haven't transitioned all our documentation from the [old Google Code site](https://code.google.com/p/gtfs-osm-sync/) yet.
 
 In the mean time, here are links to the old documentation:
 

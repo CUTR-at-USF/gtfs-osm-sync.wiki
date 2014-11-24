@@ -5,6 +5,4 @@ In this project, we create a tool for synchronizing transit data between the pub
 See the [README](https://github.com/CUTR-at-USF/gtfs-osm-sync) for basic information about the project.
 
 Wiki pages:
-* Getting Started
-* Common Errors
-* Tool Data Request
+* [Getting Started](https://github.com/CUTR-at-USF/gtfs-osm-sync/wiki/Getting-started)

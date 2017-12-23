@@ -14,7 +14,7 @@ See the main [README](https://github.com/CUTR-at-USF/gtfs-osm-sync) page.
 
 ## Using GO_Sync
 
-On the main screen, there are two tabs, representing two main features GO_Sync can do: Compare data and Revert Changeset
+On the main screen, there are two tabs, representing two main features GO_Sync can do: **Compare Data** and **Revert Changeset**
 
 ![Figure 1: GO_Sync Main Form](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/mainform_compare.jpg)
 
@@ -22,19 +22,19 @@ On the main screen, there are two tabs, representing two main features GO_Sync c
 
   *  All the fields with asterisk are required.
 
-*    Operator Full Name is the full name of the transit agency which is in charge of the dataset you are going to import.
+*    **Operator Full Name** is the full name of the transit agency which is in charge of the dataset you are going to import.
 
-*    Operator Abbreviation is also the name of the transit agency but in a simpler form. This field is used when creating name for bus route. Bus route name is in the format: (ABBREVIATE) + route + (bus route ref)
+*    **Operator Abbreviation** is also the name of the transit agency but in a simpler form. This field is used when creating name for bus route. Bus route name is in the format: `(ABBREVIATE) + route + (bus route ref)`
 
-*    Operator Alias are all the possible names of that transit agency, separated by semi-colon (“;”). These alias, operator full name, and abbreviate are used to match bus stops from the same agency. Since OSM has users from different backgrounds, this method hopefully increase the accuracy of matching stops while GO_Sync compares bus stops between GTFS dataset and OSM data.
+*    **Operator Alias** are all the possible names of that transit agency, separated by semi-colon (“;”). These alias, operator full name, and abbreviate are used to match bus stops from the same agency. Since OSM has users from different backgrounds, this method hopefully increase the accuracy of matching stops while GO_Sync compares bus stops between GTFS dataset and OSM data.
 
-* Operator NTD ID is the National Transit Database identification number. This is only for U.S. transit agencies and you can get the number from here. For other agencies not listed in the above link, it’s only optional. Note: **With the current version 0.9, GO_Sync has an auto-complete functionality. If you're dealing with an U.S. transit agency and this field is not automated, please report the issues for us. Furthermore, if you'd like GO_Sync to automate any other information, please feel free to contact us so we can improve this application.**
+* **Operator NTD ID** is the National Transit Database identification number. This is only for U.S. transit agencies and you can get the number from here. For other agencies not listed in the above link, it’s only optional. Note: **With the current version 0.9, GO_Sync has an auto-complete functionality. If you're dealing with an U.S. transit agency and this field is not automated, please report the issues for us. Furthermore, if you'd like GO_Sync to automate any other information, please feel free to contact us so we can improve this application.**
 
-*   GTFS ID Digit is how many number of digit in your stop_id that you want to put in. This is also optional.
+*   **GTFS ID Digit** is how many digits in your stop_id that you want to put in. This is also optional.
 
 *  Last but not least is the GTFS input.
-1. If you already have a GTFS dataset in your local computer, please select "Folder or Zip File" option and then use the "Browse" button to locate your file. For this specific option, keep in mind that your transit agency must have **at least 4 files**: stops.txt, stop_times.txt, routes.txt, and trips.txt in that directory.
-2. If you know a GTFS dataset from an Internet link, please select "URL" option and input the direct link to your GTFS dataset.
+1. If you already have a GTFS dataset in your local computer, please select "**Folder or Zip File**" option and then use the "Browse" button to locate your file. For this specific option, keep in mind that your transit agency must have **at least 4 files**: `stops.txt`, `stop_times.txt`, `routes.txt`, and `trips.txt` in that directory.
+2. If you know a GTFS dataset from an Internet link, please select "**URL**" option and input the direct link to your GTFS dataset.
 
 *    Below is the form when it is completely filled.
 
@@ -55,9 +55,9 @@ On the main screen, there are two tabs, representing two main features GO_Sync c
 
 *    GTFS stops drop down gives you a list of stops in the corresponding category.
 
-*    If a stop is in "New GTFS stops with Potential Matches in OSM," there are several OSM stops in the OSM stops drop down for you to select. The map in GO_Sync report would help you to determine the right match.
+*    If a stop is in "**New GTFS stops with Potential Matches in OSM**," there are several OSM stops in the OSM stops drop down for you to select. The map in GO_Sync report would help you to determine the right match.
 
-*    The table in the report has 4 columns. The first column is "Tag Names", which are all the tags from GTFS stop and OSM stop. The second column named "GTFS Values," which give you all the associated values with the tag name in the same row. Similarly, "OSM Values" are values of the corresponding keys from OSM stops. "New Values" are values that are to be inserted in OSM. One notice is that you can only **change values in "New Values" by selecting the checkboxes and at the same time, the equivalent row needs to be white.**
+*    The table in the report has 4 columns. The first column is "**Tag Names**", which are all the tags from GTFS stop and OSM stop. The second column named "**GTFS Values**," which give you all the associated values with the tag name in the same row. Similarly, "**OSM Values**" are values of the corresponding keys from OSM stops. "**New Values**" are values that are to be inserted in OSM. One notice is that you can only _change values in "New Values" by selecting the checkboxes and at the same time, the equivalent row needs to be white._
 
 *    The map is interactive. In addition to displaying the selected stops, the map can show stop data once you click on any stops.
 
@@ -73,9 +73,10 @@ On the main screen, there are two tabs, representing two main features GO_Sync c
 
 ## Additional Features
 
-*    The report also has a file menu, in which you can export bus stops data to GTFS format or data with additional OSM information.
+*    The report also has a **File** menu, in which you can export bus stops data to GTFS format or data with additional OSM information.
 
 Remember: **Pay close attention to the data you are dealing with before uploading your dataset. We strongly suggest you to interact with OSM forums and listserv before any mass uploads.**
+
 ## Revert Changeset
 
 * A changeset is an OpenStreetMap object which contains all user activities when they interact with the server for uploading new dataset. Occasionally, GO_Sync users make mistakes in importing stops into OpenStreetMap. This functionality comes into place to correct user’s mistakes.

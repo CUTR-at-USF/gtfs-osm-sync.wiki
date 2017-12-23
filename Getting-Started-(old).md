@@ -6,7 +6,7 @@
 
 ## Installing and Running GO_Sync
 
-See the main [https://github.com/CUTR-at-USF/gtfs-osm-sync](README) page.
+See the main [README](https://github.com/CUTR-at-USF/gtfs-osm-sync) page.
 
 ## Using GO_Sync
 

@@ -1,7 +1,7 @@
 # Instructions on using GO_Sync
 ## Requirements
 
- 1. Java Runtime Environment (JRE). Downloaded here
+ 1. Java Runtime Environment (JRE). Downloaded [here](http://www.oracle.com/technetwork/java/javase/downloads/). 
  2. GTFS zip file or direct link to GTFS zip file from the Internet. **Note:You MUST have permission from the owner of the GTFS data (e.g., transit agency) before uploading it into OSM.**
 
 ## Install GO_Sync
@@ -15,9 +15,8 @@ After you finish installing GO_Sync, go to the installed directory and run the e
 
 A main screen pops up. There are two tabs, representing two main features GO_Sync can do: Compare data and Revert Changeset
 
-    http://gtfs-osm-sync.googlecode.com/svn/trunk/Image/v0.9/mainform_compare.jpg
+![Figure 1: GO_Sync Main Form](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/mainform_compare.jpg)
 
-        Figure 1: GO_Sync Main Form
 ##  Compare Data
 
   *  All the fields with asterisk are required.
@@ -38,24 +37,18 @@ A main screen pops up. There are two tabs, representing two main features GO_Syn
 
 *    Below is the form when it is completely filled.
 
-    http://gtfs-osm-sync.googlecode.com/svn/trunk/Image/v0.9/mainform_compare_filled.jpg
-
-        Figure 2: GO_Sync Main Form Filled
+![Figure 2: GO_Sync Main Form Filled](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/mainform_compare_filled.jpg)
 
 *    The text field at the bottom of the application shows the progress and which task GO_Sync has completed. Depends on how big your GTFS dataset is and the load of XAPI server, GO_Sync might take several minutes to complete its task. Hit run and go get a cup of coffee :D.
 
 *    A screenshot while GO_Sync is comparing bus stops data
 
-    http://gtfs-osm-sync.googlecode.com/svn/trunk/Image/v0.9/running1.jpg
-
-        Figure 3: GO_Sync Running
+![Figure 3: GO_Sync Running](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/running1.jpg)        
 
 *    After processing all the data, a report is generated.
 ##    Report Stop Viewer
 
-        http://gtfs-osm-sync.googlecode.com/svn/trunk/Image/v0.9/report_stop_viewer_1.jpg
-
-    Figure 4: Stop Report
+![Figure 4: Stop Report](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/report_stop_viewer_1.jpg)    
 
 *    There are 4 stop categories to view. Tool tips are provided when you let your mouse sit for few seconds.
 
@@ -71,9 +64,7 @@ A main screen pops up. There are two tabs, representing two main features GO_Syn
 
 *    **Prerequisite:** Transit agency bus route data are created with relation. In practice, an OpenStreetMap relation can only be linked with existing objects. Therefore, in the four bus stop categories, GO_Sync takes into account bus routes from only two bus stop sets: "Existing stops" and "Existing stops with Updates." Those bus stops have been previously coded in the server and, therefore, have their own OpenStreetMap identification number (id).
 
-    http://gtfs-osm-sync.googlecode.com/svn/trunk/Image/v0.9/report_route_viewer.jpg
-
-        Figure 5: Route Report
+![Figure 5: Route Report](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/report_route_viewer.jpg)        
 
 *    This report route viewer also works the same as the report stop viewer.
 

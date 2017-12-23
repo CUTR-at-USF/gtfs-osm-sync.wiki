@@ -1,4 +1,8 @@
 # Instructions on using GO_Sync
+
+## Latest Version
+This documentation refers to version 0.9 of GO-Sync. It may be out of date when using the latest version.
+
 ## Requirements
 
  1. Java Runtime Environment (JRE). Downloaded [here](http://www.oracle.com/technetwork/java/javase/downloads/). 

@@ -57,7 +57,7 @@ On the main screen, there are two tabs, representing two main features GO_Sync c
 
 *    If a stop is in "**New GTFS stops with Potential Matches in OSM**," there are several OSM stops in the OSM stops drop down for you to select. The map in GO_Sync report would help you to determine the right match.
 
-*    The table in the report has 4 columns. The first column is "**Tag Names**", which are all the tags from GTFS stop and OSM stop. The second column named "**GTFS Values**," which give you all the associated values with the tag name in the same row. Similarly, "**OSM Values**" are values of the corresponding keys from OSM stops. "**New Values**" are values that are to be inserted in OSM. One notice is that you can only _change values in "New Values" by selecting the checkboxes and at the same time, the equivalent row needs to be white._
+*    The table in the report has 4 columns. The first column is "**Tag Names**", which are all the tags from GTFS stop and OSM stop. The second column named "**GTFS Values**," which give you all the associated values with the tag name in the same row. Similarly, "**OSM Values**" are values of the corresponding keys from OSM stops. "**New Values**" are values that are to be inserted in OSM. One notice is that you can only **change values in "New Values" by selecting the checkboxes and at the same time, the equivalent row needs to be white.**
 
 *    The map is interactive. In addition to displaying the selected stops, the map can show stop data once you click on any stops.
 

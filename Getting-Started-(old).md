@@ -4,16 +4,13 @@
  1. Java Runtime Environment (JRE). Downloaded [here](http://www.oracle.com/technetwork/java/javase/downloads/). 
  2. GTFS zip file or direct link to GTFS zip file from the Internet. **Note:You MUST have permission from the owner of the GTFS data (e.g., transit agency) before uploading it into OSM.**
 
-## Install GO_Sync
+## Installing and Running GO_Sync
 
-1.   Download GO-Sync-installer.jar from here
-2.   Run the downloaded file. Follow the step-by-step instructions. If you have any problems, please report back to us.
+See the main [https://github.com/CUTR-at-USF/gtfs-osm-sync](README) page.
 
-## Running GO_Sync
+## Using GO_Sync
 
-After you finish installing GO_Sync, go to the installed directory and run the executable GO_Sync.jar
-
-A main screen pops up. There are two tabs, representing two main features GO_Sync can do: Compare data and Revert Changeset
+On the main screen, there are two tabs, representing two main features GO_Sync can do: Compare data and Revert Changeset
 
 ![Figure 1: GO_Sync Main Form](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/mainform_compare.jpg)
 

@@ -28,7 +28,7 @@ On the main screen, there are two tabs, representing two main features GO_Sync c
 
 *    **Operator Alias** are all the possible names of that transit agency, separated by semi-colon (“;”). These alias, operator full name, and abbreviate are used to match bus stops from the same agency. Since OSM has users from different backgrounds, this method hopefully increase the accuracy of matching stops while GO_Sync compares bus stops between GTFS dataset and OSM data.
 
-* **Operator NTD ID** is the National Transit Database identification number. This is only for U.S. transit agencies and you can get the number from here. For other agencies not listed in the above link, it’s only optional. Note: **With the current version 0.9, GO_Sync has an auto-complete functionality. If you're dealing with an U.S. transit agency and this field is not automated, please report the issues for us. Furthermore, if you'd like GO_Sync to automate any other information, please feel free to contact us so we can improve this application.**
+* **Operator NTD ID** is the National Transit Database identification number. This is only for U.S. transit agencies and you can get the number from [here](https://www.transit.dot.gov/ntd). For other agencies not listed in the above link, it’s only optional. Note: **With the current version 0.9, GO_Sync has an auto-complete functionality. If you're dealing with an U.S. transit agency and this field is not automated, please report the issues for us. Furthermore, if you'd like GO_Sync to automate any other information, please feel free to contact us so we can improve this application.**
 
 *   **GTFS ID Digit** is how many digits in your stop_id that you want to put in. This is also optional.
 

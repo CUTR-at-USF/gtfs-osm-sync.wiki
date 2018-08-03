@@ -16,7 +16,7 @@ See the main [README](https://github.com/CUTR-at-USF/gtfs-osm-sync) page.
 
 On the main screen, there are two tabs, representing two main features GO_Sync can do: **Compare Data** and **Revert Changeset**
 
-![Figure 1: GO_Sync Main Form](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/mainform_compare.jpg)
+![Figure 1: GO_Sync Main Form](https://github.com/CUTR-at-USF/gtfs-osm-sync/blob/master/GO_Sync/doc/Image/v0.9/mainform_compare.jpg)
 
 ##  Compare Data
 
@@ -24,7 +24,7 @@ On the main screen, there are two tabs, representing two main features GO_Sync c
 
 *    **Operator Full Name** is the full name of the transit agency which is in charge of the dataset you are going to import.
 
-*    **Operator Abbreviation** is also the name of the transit agency but in a simpler form. This field is used when creating name for bus route. Bus route name is in the format: `(ABBREVIATE) + route + (bus route ref)`
+*    **Operator Abbreviation** is also the name of the transit agency but in a simpler form. This field is used when creating name for bus route. Bus route name is in the format: `(ABBREVIATE) + route + (bus rout>e ref)`
 
 *    **Operator Alias** are all the possible names of that transit agency, separated by semi-colon (“;”). These alias, operator full name, and abbreviate are used to match bus stops from the same agency. Since OSM has users from different backgrounds, this method hopefully increase the accuracy of matching stops while GO_Sync compares bus stops between GTFS dataset and OSM data.
 
@@ -38,18 +38,18 @@ On the main screen, there are two tabs, representing two main features GO_Sync c
 
 *    Below is the form when it is completely filled.
 
-![Figure 2: GO_Sync Main Form Filled](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/mainform_compare_filled.jpg)
+![Figure 2: GO_Sync Main Form Filled](https://github.com/CUTR-at-USF/gtfs-osm-sync/blob/master/GO_Sync/doc/Image/v0.9/mainform_compare_filled.jpg)
 
 *    The text field at the bottom of the application shows the progress and which task GO_Sync has completed. Depends on how big your GTFS dataset is and the load of XAPI server, GO_Sync might take several minutes to complete its task. Hit run and go get a cup of coffee :D.
 
 *    A screenshot while GO_Sync is comparing bus stops data
 
-![Figure 3: GO_Sync Running](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/running1.jpg)        
+![Figure 3: GO_Sync Running](https://github.com/CUTR-at-USF/gtfs-osm-sync/blob/master/GO_Sync/doc/Image/v0.9/running1.jpg)        
 
 *    After processing all the data, a report is generated.
 ##    Report Stop Viewer
 
-![Figure 4: Stop Report](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/report_stop_viewer_1.jpg)    
+![Figure 4: Stop Report](https://github.com/CUTR-at-USF/gtfs-osm-sync/blob/master/GO_Sync/doc/Image/v0.9/report_stop_viewer_1.jpg)    
 
 *    There are 4 stop categories to view. Tool tips are provided when you let your mouse sit for few seconds.
 
@@ -65,7 +65,7 @@ On the main screen, there are two tabs, representing two main features GO_Sync c
 
 *    **Prerequisite:** Transit agency bus route data are created with relation. In practice, an OpenStreetMap relation can only be linked with existing objects. Therefore, in the four bus stop categories, GO_Sync takes into account bus routes from only two bus stop sets: "Existing stops" and "Existing stops with Updates." Those bus stops have been previously coded in the server and, therefore, have their own OpenStreetMap identification number (id).
 
-![Figure 5: Route Report](https://github.com/CUTR-at-USF/gtfs-osm-sync/tree/master/GO_Sync/doc/Image/v0.9/report_route_viewer.jpg)        
+![Figure 5: Route Report](https://github.com/CUTR-at-USF/gtfs-osm-sync/blob/master/GO_Sync/doc/Image/v0.9/report_route_viewer.jpg)        
 
 *    This report route viewer also works the same as the report stop viewer.
 

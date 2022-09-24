@@ -1,0 +1,1 @@
+In order to prevent mass uploading without community consent/buy-in, the original upload function has been disabled.
